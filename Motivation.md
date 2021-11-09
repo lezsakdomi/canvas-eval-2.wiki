@@ -5,10 +5,11 @@ This project was made for auto-evaluation of assignments for ELTE IK's `{IP-18KV
 It's my second attempt to statisfy my need. This app uses rubrics, and provides feedback through comments. Locally only a subject-specific evaluator script is needed.
 
 ### To do
-[ ] Handle late assignments
-[ ] Handle multiple rubric fields with same amount of points
-[ ] Browser plugin to evaluate assignments with one-click
-[ ] HTML/Websocket interface
-[ ] Live mode
-[ ] Parallel processing
-[ ] Using virtualization for enhanced security
+ [ ] Handle late assignments
+ [ ] Handle multiple rubric fields with same amount of points
+ [ ] Browser plugin to evaluate assignments with one-click
+ [ ] HTML/Websocket interface
+ [ ] Live mode
+ [ ] Parallel processing
+ [ ] Using virtualization for enhanced security
+ [ ] CLI help
