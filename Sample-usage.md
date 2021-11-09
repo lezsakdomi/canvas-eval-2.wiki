@@ -1,5 +1,8 @@
 Here's how I use this app for my Agda curse at ELTE:
 
+## Generating Canvas API token
+Head to <https://canvas.elte.hu/profile/settings> and click on _Új hozzáférési jegyzék_ (_New usage access_) under _Jóváhagyott alkalmazás-integrációk:_ (_Approoved application-integrations:_).
+
 ## Local configuration
 ### Software requirements
 Deno is required
